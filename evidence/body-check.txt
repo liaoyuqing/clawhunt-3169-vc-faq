@@ -1,0 +1,6 @@
+[body] chars=7504 limit=10000 ok=true
+[body] total=30 ids_consecutive=true answers_max=83
+[body] cats=官网线索=8/参观接待=8/报价与合同=8/房态与入驻=6
+[body] must_cover=5/5
+RESULT: PASS
+EXIT=0

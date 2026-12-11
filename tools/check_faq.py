@@ -3,10 +3,10 @@
 """check_faq.py —— 校验招商顾问 FAQ 的结构、字段与必答场景覆盖。
 
 用法：
-  python tools/check_faq.py faq.md --all
-  python tools/check_faq.py faq.md --rules count
-  python tools/check_faq.py faq.md --rules fields --csv evidence/faq-fields.csv
-  python tools/check_faq.py faq.md --rules must-cover
+  python tools/check_faq.py 招商顾问FAQ.md --all
+  python tools/check_faq.py 招商顾问FAQ.md --rules count
+  python tools/check_faq.py 招商顾问FAQ.md --rules fields --csv evidence/faq-fields.csv
+  python tools/check_faq.py 招商顾问FAQ.md --rules must-cover
 
 规则：
   count      30 问、4 类 8/8/8/6、编号 Q01-Q30 唯一且连续、类内归属正确
